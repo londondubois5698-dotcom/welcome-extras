@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="call" viewBox="0 0 24 24">
+    <path fill="currentColor" stroke="none" d="M5.9 2C3.7 2 2 3.7 2 6c0 7.7 8.3 16 16 16 2.3 0 4-1.7 4-3.9v-1.7c0-.8-.5-1.5-1.3-1.7l-4.1-1c-.6-.2-1.3 0-1.7.5l-1.6 2a16 16 0 0 1-5.5-5.5l2-1.6c.5-.4.7-1.1.5-1.7l-1-4.1C9.1 2.5 8.4 2 7.6 2Z"/>
+  </symbol>
+  <symbol id="headset" viewBox="0 0 24 24">
+    <path d="M3 14v-3a9 9 0 0 1 18 0v6a5 5 0 0 1-5 5h-4"/>
+    <rect x="3" y="11" width="4.5" height="7" rx="1.8"/><rect x="16.5" y="11" width="4.5" height="7" rx="1.8"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="signal" viewBox="0 0 24 24"><path stroke-width="3.5" d="M3 19v-2m6 2v-6m6 6V9m6 10V5"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="1.5" width="13" height="21" rx="3"/><path d="M10.5 5h3m-2 14h1"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="M2.7 6.8 12 2l9.3 4.8v10.4L12 22l-9.3-4.8ZM12 22V11.6L2.7 6.8m18.6 0L12 11.6M7.25 4.5l9.5 4.8v4"/></symbol>
+  <symbol id="swap" viewBox="0 0 24 24"><path d="M3 7h17l-4-4m5 14H4l4 4"/></symbol>
+  <symbol id="tag" viewBox="0 0 24 24"><path d="M3 3h9l9.5 9.5-9 9L3 12Z"/><circle cx="8" cy="8" r="1"/></symbol>
+  <symbol id="tv" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
+</svg>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061d42">
+  <title>Welcome Extras | Activate your phone, check your bill &amp; set up internet</title>
+  <meta name="description" content="London’s quick guide to AT&amp;T. Activate an eSIM or SIM card, find your balance, connect your home internet and call VIP customer service.">
+  <meta property="og:title" content="Welcome Extras | Your AT&amp;T quick guide">
+  <meta property="og:description" content="Set up your phone and internet, check your bill or get help from VIP customer service.">
+  <meta property="og:image" content="https://londondubois5698-dotcom.github.io/welcome-extras/preview/welcome-preview.jpg">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container masthead">
+      <div class="brand"><img src="assets/att.svg" alt="AT&amp;T" width="104" height="43"><span>Welcome Extras</span></div>
+      <a class="vip" href="tel:+18336033322">
+        <svg aria-hidden="true"><use href="assets/icons.svg#headset"/></svg>
+        <span class="vip-label">Call your new VIP customer service line<small>For any questions or issues</small></span>
+        <span class="number"><svg aria-hidden="true"><use href="assets/icons.svg#call"/></svg>833-603-3322</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img class="phones" src="assets/phones.webp" alt="" fetchpriority="high" width="1536" height="1024">
+      <div class="intro">
+        <div class="eyebrow"><svg aria-hidden="true"><use href="assets/icons.svg#signal"/></svg> Quick start guide</div>
+        <h1>Let’s get you<br><span>connected.</span></h1>
+        <p>Set up an eSIM or SIM card on a new phone or one you already own.</p>
+        <a class="primary" data-guide="activate" href="https://www.att.com/activations/activatewireless/">Activate your phone now <svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+      </div>
+    </section>
+
+    <nav class="cards" aria-label="Popular help topics">
+      <a class="card" data-guide="bill" href="https://www.att.com/acctmgmt/billing/mybillingcenter">
+        <span class="art bill"></span>
+        <h2>How much is my bill?</h2>
+        <p>See your balance and due date. Find out why your first bill may be higher.</p>
+        <span class="action"><span>Check my bill</span> <svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></span>
+      </a>
+      <a class="card" data-guide="internet" href="https://www.att.com/support/article/internet/KM1322621/">
+        <span class="art wifi"></span>
+        <h2>Set up my internet</h2>
+        <p>Connect to Wi-Fi with AT&amp;T Fiber or Internet Air.</p>
+        <span class="action"><span>Start setup</span> <svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></span>
+      </a>
+      <a class="card" href="https://rewardcenteroffers.com/ETF" target="_blank" rel="noopener">
+        <span class="art wallet"></span>
+        <h2>Switcher phone payoff</h2>
+        <p>Switched to AT&amp;T? Submit your old carrier’s bill to claim an eligible reward.</p>
+        <span class="action"><span>Claim my reward</span> <svg aria-hidden="true"><use href="assets/icons.svg#external"/></svg></span>
+      </a>
+    </nav>
+
+    <section class="extras">
+      <h2>More quick links</h2>
+      <div class="rows">
+        <a href="https://www.att.com/orders/checkmyorder"><svg aria-hidden="true"><use href="assets/icons.svg#box"/></svg>Track my order</a>
+        <a href="https://www.att.com/portstatus/"><svg aria-hidden="true"><use href="assets/icons.svg#swap"/></svg>Check number transfer</a>
+        <a href="https://tradein.att.com/" data-guide="trade"><svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Trade in my old phone</a>
+        <a href="https://www.att.com/offers/discount-program/appreciation/"><svg aria-hidden="true"><use href="assets/icons.svg#tag"/></svg>Appreciation discounts</a>
+        <a href="https://www.directv.com/support/article/000115553" data-guide="tv"><svg aria-hidden="true"><use href="assets/icons.svg#tv"/></svg>DIRECTV &amp; streaming</a>
+        <a href="https://www.att.com/myatt/"><svg aria-hidden="true"><use href="assets/icons.svg#user"/></svg>Sign in to myAT&amp;T</a>
+      </div>
+    </section>
+
+    <section class="extras">
+      <h2>Call for help</h2>
+      <div class="rows contacts">
+        <a href="tel:+18888987685">Number transfers<span>888-898-7685</span></a>
+        <a href="tel:+18334700693">Device returns &amp; support<span>833-470-0693</span></a>
+        <a href="tel:+12053108645">Your representative, London<span>205-310-8645</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="container">Prepared by London, an independent representative. Offers depend on eligibility and current terms.</footer>
+
+  <dialog id="activate" aria-labelledby="activate-title">
+    <div class="dialog-head">
+      <h2 id="activate-title">Activate your phone</h2>
+      <button class="close" aria-label="Close"><svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    </div>
+    <div class="body">
+      <div class="choices" role="group" aria-label="SIM type">
+        <button aria-pressed="true" aria-controls="esim">eSIM (digital)</button>
+        <button aria-pressed="false" aria-controls="sim">SIM card</button>
+      </div>
+      <p id="esim">An eSIM is built into your phone. Use this for U.S. iPhone 17 and 18 models or an AT&amp;T digital SIM.</p>
+      <p id="sim" hidden>Use this if AT&amp;T sent a small plastic card or installed one in your phone.</p>
+      <details>
+        <summary>Bringing your own phone (BYOD)?</summary>
+        <p>Make sure your phone is unlocked by your previous carrier. If you have an AT&amp;T plan and SIM or eSIM for this phone, follow the steps below.</p>
+        <p>Still need one? <a href="https://www.att.com/buy/byod/">Check compatibility and get a SIM or eSIM</a> from AT&amp;T first. Keep your old service active until your number transfers.</p>
+      </details>
+      <ol>
+        <li>
+          <h3>Start on AT&amp;T’s website</h3>
+          <p>Enter the <strong>wireless number</strong> you’re activating and your <strong>billing or shipping ZIP Code</strong>. Tap <strong>Continue</strong> and follow the prompts.</p>
+          <a class="primary" href="https://www.att.com/activations/activatewireless/">Activate on AT&amp;T <svg aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a>
+          <p class="hint">Transferring a number? Do this before turning on your new phone. If your new number is already active, go to step 2.</p>
+        </li>
+        <li data-for="esim">
+          <h3>Connect to Wi-Fi and install your eSIM</h3>
+          <p>Turn on your phone. Join Wi-Fi and accept the AT&amp;T cellular plan when it appears. If you don’t see it, choose your phone below.</p>
+          <label for="device">Phone type</label>
+          <select id="device">
+            <option value="iphone">iPhone 18, 17 &amp; other iPhones</option>
+            <option value="galaxy">Samsung Galaxy</option>
+            <option value="pixel">Google Pixel</option>
+            <option value="android">Other Android</option>
+          </select>
+          <div class="path" aria-live="polite">
+            <p id="iphone">Settings → Cellular → Add eSIM or Set Up Cellular. <small>For iPhone 18 Pro Max, update iOS first in Settings → General → Software Update.</small></p>
+            <p id="galaxy" hidden>Settings → Connections → SIM manager → Add eSIM.</p>
+            <p id="pixel" hidden>Settings → Network &amp; internet → SIMs → Add SIM → Set up an eSIM.</p>
+            <p id="android" hidden>Search Settings for “eSIM.” Choose Add eSIM or Download SIM. <a href="https://www.att.com/device-support/">Find your model’s instructions</a>.</p>
+          </div>
+          <p>Choose AT&amp;T and follow the prompts. Scan a QR code only if AT&amp;T gave you one.</p>
+        </li>
+        <li data-for="sim" hidden>
+          <h3>Insert your AT&amp;T SIM card</h3>
+          <p>Already installed? Leave it in place. Otherwise, turn off your phone. Use the SIM tool to open the tray, line up the cut corner of the card and slide the tray back in.</p>
+          <p>Turn the phone on, connect to Wi-Fi and follow the setup prompts.</p>
+        </li>
+        <li>
+          <h3>Make a test call</h3>
+          <p>Restart your phone. Turn off Wi-Fi, then call someone and send a text. If both work, you’re connected.</p>
+        </li>
+      </ol>
+      <details>
+        <summary>Still no service?</summary>
+        <p>Check that Airplane Mode is off and your AT&amp;T line is turned on. Don’t delete your eSIM.</p>
+        <p><a href="https://www.att.com/portstatus/">Check your number transfer</a> or <a href="tel:+18888987685">call 888-898-7685</a> for transfer help.</p>
+        <p><a href="https://www.att.com/support/how-to/wireless/esim-get-started/">Get eSIM help from AT&amp;T</a></p>
+      </details>
+    </div>
+  </dialog>
+
+  <dialog id="bill" aria-labelledby="bill-title">
+    <div class="dialog-head">
+      <h2 id="bill-title">How much is my bill?</h2>
+      <button class="close" aria-label="Close"><svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    </div>
+    <div class="body">
+      <p>Sign in to myAT&amp;T and select your account. Look for <strong>Amount due</strong> and <strong>Due date</strong>. Select your latest bill to see each charge.</p>
+      <a class="primary" href="https://www.att.com/acctmgmt/billing/mybillingcenter">View my AT&amp;T bill <svg aria-hidden="true"><use href="assets/icons.svg#external"/></svg></a>
+      <div class="tip">
+        <h3>Get your balance by text</h3>
+        <p>On an active AT&amp;T monthly wireless line, dial <strong>*225#</strong> and press <strong>Call</strong>. AT&amp;T will text your balance and due date for free.</p>
+        <button id="copy-code" aria-live="polite">Copy *225#</button>
+      </div>
+      <details>
+        <summary>My first bill isn’t ready yet</summary>
+        <p>For an estimate, open <a href="https://www.att.com/acctmgmt/billing/mybillingcenter">myAT&amp;T billing</a> and choose <strong>Manage settings → View my Customer Service Summary</strong>, if available. Some promotions may be missing from the estimate.</p>
+      </details>
+      <details>
+        <summary>Why is my first bill higher?</summary>
+        <p><strong>First bill</strong> — You may pay for a partial month plus the next full month, activation or installation fees, device payments, and taxes.</p>
+        <p><strong>Second bill</strong> — One-time charges usually drop off. Compare your monthly plan and device payments with your order.</p>
+        <p><strong>Third bill</strong> — Some eligible credits can take up to three billing cycles. Check your offer terms and call VIP support if a credit is overdue.</p>
+        <p><a href="https://www.att.com/support/article/my-account/KM1009257/">Read AT&amp;T’s first bill guide</a></p>
+      </details>
+      <details>
+        <summary>Where are my discounts?</summary>
+        <p>In myAT&amp;T, go to <strong>Last bill → View discounts</strong>. Confirm that any required trade-in, AutoPay, paperless billing or <a href="https://www.att.com/offers/discount-program/appreciation/">Appreciation Savings verification</a> is complete.</p>
+      </details>
+    </div>
+  </dialog>
+
+  <dialog id="internet" aria-labelledby="internet-title">
+    <div class="dialog-head">
+      <h2 id="internet-title">Set up my internet</h2>
+      <button class="close" aria-label="Close"><svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    </div>
+    <div class="body">
+      <div class="choices" role="group" aria-label="Internet service">
+        <button aria-pressed="true" aria-controls="fiber">AT&amp;T Fiber</button>
+        <button aria-pressed="false" aria-controls="air">Internet Air</button>
+      </div>
+      <p id="fiber">For self-installation, start on the activation date in your order. If you booked a technician, they’ll activate your service.</p>
+      <p id="air" hidden>Have your All-Fi Hub and power cord ready. You’ll use the app to find the best spot for a strong signal.</p>
+      <ol>
+        <li>
+          <h3>Get AT&amp;T Smart Home Manager</h3>
+          <p>Download the app on your phone, then sign in with your AT&amp;T ID or create one.</p>
+          <div class="stores">
+            <a href="https://apps.apple.com/us/app/smart-home-manager/id1258654743">iPhone app ↗</a>
+            <a href="https://play.google.com/store/apps/details?id=com.att.shm">Android app ↗</a>
+          </div>
+        </li>
+        <li data-for="fiber">
+          <h3>Connect the gateway</h3>
+          <p>Use the pictures in the app to connect the cable from the wall to your gateway (Wi-Fi box). Plug in the power cord. Wait for the app to confirm activation.</p>
+        </li>
+        <li data-for="air" hidden>
+          <h3>Find a spot for your All-Fi Hub</h3>
+          <p>Tap <strong>Set up equipment</strong>. Scan the code under the hub when prompted. Use the app’s signal check to choose a spot, then plug in the hub and wait for activation.</p>
+        </li>
+        <li>
+          <h3>Join your Wi-Fi</h3>
+          <p>On your phone, open <strong>Settings → Wi-Fi</strong>. Select the network name shown in the app and enter its password. Open a website to test your connection.</p>
+        </li>
+      </ol>
+      <a data-for="fiber" href="https://www.att.com/support/article/internet/KM1322621/">See AT&amp;T’s installation guide ↗</a>
+      <a data-for="air" hidden href="https://www.att.com/support/article/internet/000118819/">See the Internet Air setup guide ↗</a>
+    </div>
+  </dialog>
+
+  <dialog id="trade" aria-labelledby="trade-title">
+    <div class="dialog-head">
+      <h2 id="trade-title">Trade in my old phone</h2>
+      <button class="close" aria-label="Close"><svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    </div>
+    <div class="body">
+      <p>Check the deadline in your offer. Most trade-ins need to be sent within <strong>30 days of activation</strong>.</p>
+      <ol>
+        <li>Back up your old phone. Make sure your photos, contacts and accounts work on the new phone.</li>
+        <li>Turn off Find My or other activation locks, sign out, erase your old device and remove any physical SIM card.</li>
+        <li>Follow your trade-in instructions. Use the trade-in label and packaging, not the new phone’s return label. Keep your receipt and tracking number.</li>
+      </ol>
+      <a class="primary" href="https://tradein.att.com/">Open AT&amp;T Trade-in ↗</a>
+    </div>
+  </dialog>
+
+  <dialog id="tv" aria-labelledby="tv-title">
+    <div class="dialog-head">
+      <h2 id="tv-title">DIRECTV &amp; streaming</h2>
+      <button class="close" aria-label="Close"><svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    </div>
+    <div class="body">
+      <ol>
+        <li>Open your DIRECTV activation email or <a href="https://www.directv.com/">sign in to DIRECTV</a> to check your package.</li>
+        <li>If Disney+ and Hulu are included, use the activation link and your existing Disney+ login if you have one.</li>
+        <li>Sign in to each app on your TV. Once both work, check any separate subscriptions to avoid paying twice.</li>
+      </ol>
+      <a class="primary" href="https://www.directv.com/support/article/000115553">Disney+ &amp; Hulu setup ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>
