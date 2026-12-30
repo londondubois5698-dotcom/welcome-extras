@@ -70,16 +70,3 @@ for (const link of document.querySelectorAll('a[href^="https:"]')) {
   link.target = '_blank';
   link.rel = 'noopener';
 }
-
-const copyCode = document.getElementById('copy-code');
-let resetCodeLabel;
-copyCode.addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText('*225#');
-    copyCode.textContent = 'Copied! Paste into your keypad.';
-  } catch {
-    copyCode.textContent = 'Type *225# on your keypad.';
-  }
-  clearTimeout(resetCodeLabel);
-  resetCodeLabel = setTimeout(() => { copyCode.textContent = 'Copy *225#'; }, 4000);
-});
