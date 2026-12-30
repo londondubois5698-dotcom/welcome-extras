@@ -72,6 +72,7 @@ for (const link of document.querySelectorAll('a[href^="https:"]')) {
 }
 
 const copyCode = document.getElementById('copy-code');
+let resetCodeLabel;
 copyCode.addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText('*225#');
@@ -79,5 +80,6 @@ copyCode.addEventListener('click', async () => {
   } catch {
     copyCode.textContent = 'Type *225# on your keypad.';
   }
-  setTimeout(() => { copyCode.textContent = 'Copy *225#'; }, 4000);
+  clearTimeout(resetCodeLabel);
+  resetCodeLabel = setTimeout(() => { copyCode.textContent = 'Copy *225#'; }, 4000);
 });
